@@ -1,0 +1,17 @@
+﻿<Application x:Class="WpfApp1.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:WpfApp1"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <Style x:Key="KeyCap" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="#2D3650" />
+            <Setter Property="FontSize" Value="7" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="TextAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="1" />
+            <Setter Property="Background" Value="#DDE3F0" />
+        </Style>
+    </Application.Resources>
+</Application>

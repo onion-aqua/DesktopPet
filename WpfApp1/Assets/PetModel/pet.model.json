@@ -1,0 +1,19 @@
+{
+  "formatVersion": 1,
+  "gridColumns": 14,
+  "gridRows": 18,
+  "modelHeight": 1.36,
+  "views": {
+    "front": { "texture": "front.png", "pixelWidth": 315, "pixelHeight": 420 },
+    "side":  { "texture": "side.png",  "pixelWidth": 245, "pixelHeight": 420 },
+    "back":  { "texture": "back.png",  "pixelWidth": 312, "pixelHeight": 420 }
+  },
+  "regions": {
+    "leftArm":  { "centerU": 0.18, "centerV": 0.62, "radiusU": 0.20, "radiusV": 0.23 },
+    "rightArm": { "centerU": 0.73, "centerV": 0.64, "radiusU": 0.20, "radiusV": 0.22 },
+    "tail":     { "centerU": 0.83, "centerV": 0.77, "radiusU": 0.22, "radiusV": 0.24 },
+    "leftFoot": { "centerU": 0.37, "centerV": 0.94, "radiusU": 0.13, "radiusV": 0.10 },
+    "rightFoot":{"centerU": 0.55, "centerV": 0.94, "radiusU": 0.13, "radiusV": 0.10 },
+    "hair":     { "centerU": 0.47, "centerV": 0.40, "radiusU": 0.43, "radiusV": 0.37 }
+  }
+}

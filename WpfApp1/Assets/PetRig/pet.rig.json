@@ -1,0 +1,682 @@
+{
+  "formatVersion": 1,
+  "canvasWidth": 338,
+  "canvasHeight": 445,
+  "joints": {
+    "root": {
+      "pivotX": 169,
+      "pivotY": 410,
+      "minAngle": -12,
+      "maxAngle": 12,
+      "stiffness": 150,
+      "damping": 23
+    },
+    "body": {
+      "parent": "root",
+      "pivotX": 169,
+      "pivotY": 285,
+      "minAngle": -10,
+      "maxAngle": 10
+    },
+    "head": {
+      "parent": "body",
+      "pivotX": 169,
+      "pivotY": 215,
+      "minAngle": -12,
+      "maxAngle": 12
+    },
+    "hair-back": {
+      "parent": "head",
+      "pivotX": 169,
+      "pivotY": 165,
+      "minAngle": -7,
+      "maxAngle": 7,
+      "stiffness": 39,
+      "damping": 7.5
+    },
+    "hair-front": {
+      "parent": "head",
+      "pivotX": 169,
+      "pivotY": 91,
+      "minAngle": -5,
+      "maxAngle": 5,
+      "stiffness": 50,
+      "damping": 9
+    },
+    "ahoge": {
+      "parent": "head",
+      "pivotX": 169,
+      "pivotY": 61,
+      "minAngle": -16,
+      "maxAngle": 16,
+      "stiffness": 30,
+      "damping": 6.5
+    },
+    "ear-screen-left": {
+      "parent": "head",
+      "pivotX": 105,
+      "pivotY": 184,
+      "minAngle": -9,
+      "maxAngle": 9,
+      "stiffness": 44,
+      "damping": 8
+    },
+    "ear-screen-right": {
+      "parent": "head",
+      "pivotX": 202,
+      "pivotY": 187,
+      "minAngle": -9,
+      "maxAngle": 9,
+      "stiffness": 44,
+      "damping": 8
+    },
+    "ear-side": {
+      "parent": "root",
+      "pivotX": 177,
+      "pivotY": 160,
+      "minAngle": -4,
+      "maxAngle": 4,
+      "stiffness": 48,
+      "damping": 9
+    },
+    "ear-back-left": {
+      "parent": "root",
+      "pivotX": 96,
+      "pivotY": 159,
+      "minAngle": -4,
+      "maxAngle": 4,
+      "stiffness": 48,
+      "damping": 9
+    },
+    "ear-back-right": {
+      "parent": "root",
+      "pivotX": 242,
+      "pivotY": 159,
+      "minAngle": -4,
+      "maxAngle": 4,
+      "stiffness": 48,
+      "damping": 9
+    },
+    "hair-side": {
+      "parent": "root",
+      "pivotX": 174,
+      "pivotY": 82,
+      "minAngle": -5,
+      "maxAngle": 5,
+      "stiffness": 38,
+      "damping": 7.5
+    },
+    "arm-left": {
+      "parent": "body",
+      "pivotX": 104,
+      "pivotY": 245,
+      "minAngle": -105,
+      "maxAngle": 125,
+      "stiffness": 125,
+      "damping": 19
+    },
+    "arm-right": {
+      "parent": "body",
+      "pivotX": 231,
+      "pivotY": 245,
+      "minAngle": -55,
+      "maxAngle": 105,
+      "stiffness": 125,
+      "damping": 19
+    },
+    "tail": {
+      "parent": "body",
+      "pivotX": 269,
+      "pivotY": 345,
+      "minAngle": -18,
+      "maxAngle": 18,
+      "stiffness": 72,
+      "damping": 13
+    },
+    "tail-side": {
+      "parent": "root",
+      "pivotX": 219,
+      "pivotY": 322,
+      "minAngle": -13,
+      "maxAngle": 13,
+      "stiffness": 58,
+      "damping": 11
+    },
+    "tail-back": {
+      "parent": "root",
+      "pivotX": 277,
+      "pivotY": 320,
+      "minAngle": -10,
+      "maxAngle": 10,
+      "stiffness": 60,
+      "damping": 11
+    },
+    "whale-ear-left": {
+      "parent": "head",
+      "pivotX": 78,
+      "pivotY": 157,
+      "minAngle": -11,
+      "maxAngle": 11,
+      "stiffness": 52,
+      "damping": 10
+    },
+    "whale-ear-right": {
+      "parent": "head",
+      "pivotX": 260,
+      "pivotY": 157,
+      "minAngle": -11,
+      "maxAngle": 11,
+      "stiffness": 52,
+      "damping": 10
+    },
+    "skirt": {
+      "parent": "body",
+      "pivotX": 169,
+      "pivotY": 290,
+      "minAngle": -7,
+      "maxAngle": 7,
+      "stiffness": 56,
+      "damping": 11
+    },
+    "skirt-side": {
+      "parent": "root",
+      "pivotX": 142,
+      "pivotY": 307,
+      "minAngle": -8,
+      "maxAngle": 8,
+      "stiffness": 52,
+      "damping": 10
+    },
+    "skirt-back": {
+      "parent": "root",
+      "pivotX": 169,
+      "pivotY": 303,
+      "minAngle": -7,
+      "maxAngle": 7,
+      "stiffness": 54,
+      "damping": 10
+    },
+    "foot-left": {
+      "parent": "root",
+      "pivotX": 128,
+      "pivotY": 343,
+      "minAngle": -26,
+      "maxAngle": 26,
+      "stiffness": 82,
+      "damping": 14
+    },
+    "foot-right": {
+      "parent": "root",
+      "pivotX": 177,
+      "pivotY": 343,
+      "minAngle": -26,
+      "maxAngle": 26,
+      "stiffness": 82,
+      "damping": 14
+    },
+    "side-leg-far": {
+      "parent": "root",
+      "pivotX": 123,
+      "pivotY": 341,
+      "minAngle": -23,
+      "maxAngle": 23,
+      "stiffness": 76,
+      "damping": 13
+    },
+    "side-leg-near": {
+      "parent": "root",
+      "pivotX": 139,
+      "pivotY": 341,
+      "minAngle": -25,
+      "maxAngle": 25,
+      "stiffness": 82,
+      "damping": 14
+    },
+    "held-leg-far": {
+      "parent": "root",
+      "pivotX": 126,
+      "pivotY": 337,
+      "minAngle": -13,
+      "maxAngle": 13,
+      "stiffness": 64,
+      "damping": 12
+    },
+    "held-leg-near": {
+      "parent": "root",
+      "pivotX": 153,
+      "pivotY": 338,
+      "minAngle": -13,
+      "maxAngle": 13,
+      "stiffness": 68,
+      "damping": 12
+    }
+  },
+  "views": {
+    "front": {
+      "parts": [
+        {
+          "name": "headwear",
+          "texture": "Parts/headwear.png",
+          "joint": "root",
+          "zIndex": 0
+        },
+        {
+          "name": "eyewear",
+          "texture": "Parts/eyewear.png",
+          "joint": "root",
+          "zIndex": 10
+        },
+        {
+          "name": "tail",
+          "texture": "Parts/tail.png",
+          "joint": "tail",
+          "zIndex": 20
+        },
+        {
+          "name": "back-hair",
+          "texture": "Parts/back-hair.png",
+          "joint": "hair-back",
+          "zIndex": 30
+        },
+        {
+          "name": "front-leg-left",
+          "texture": "Parts/WalkLegs/front-leg-left.png",
+          "joint": "foot-left",
+          "zIndex": 40
+        },
+        {
+          "name": "front-leg-right",
+          "texture": "Parts/WalkLegs/front-leg-right.png",
+          "joint": "foot-right",
+          "zIndex": 40
+        },
+        {
+          "name": "handwear-r",
+          "texture": "Parts/handwear-r.png",
+          "joint": "arm-left",
+          "zIndex": 50,
+          "activeZIndex": 300,
+          "outwardZIndex": 115
+        },
+        {
+          "name": "neck",
+          "texture": "Parts/neck.png",
+          "joint": "root",
+          "zIndex": 60
+        },
+        {
+          "name": "handwear-l",
+          "texture": "Parts/handwear-l.png",
+          "joint": "arm-right",
+          "zIndex": 70,
+          "activeZIndex": 300,
+          "outwardZIndex": 115
+        },
+        {
+          "name": "costume-base",
+          "texture": "Parts/Physics/costume-base.png",
+          "joint": "root",
+          "zIndex": 80
+        },
+        {
+          "name": "skirt-front",
+          "texture": "Parts/Physics/skirt-front.png",
+          "joint": "skirt",
+          "zIndex": 81
+        },
+        {
+          "name": "whale-ear-left",
+          "texture": "Parts/Physics/whale-ear-left.png",
+          "joint": "whale-ear-left",
+          "zIndex": 82
+        },
+        {
+          "name": "whale-ear-right",
+          "texture": "Parts/Physics/whale-ear-right.png",
+          "joint": "whale-ear-right",
+          "zIndex": 83
+        },
+        {
+          "name": "earwear",
+          "texture": "Parts/earwear.png",
+          "joint": "root",
+          "zIndex": 90
+        },
+        {
+          "name": "ears-r",
+          "texture": "Parts/ears-r.png",
+          "joint": "ear-screen-left",
+          "zIndex": 100
+        },
+        {
+          "name": "ears-l",
+          "texture": "Parts/ears-l.png",
+          "joint": "ear-screen-right",
+          "zIndex": 110
+        },
+        {
+          "name": "shoulder-ruffle-left-overlay",
+          "texture": "Parts/Physics/costume-base.png",
+          "joint": "root",
+          "zIndex": 116,
+          "clipX": 101,
+          "clipY": 205,
+          "clipWidth": 39,
+          "clipHeight": 61,
+          "visibilityRule": "unless-left-inward"
+        },
+        {
+          "name": "shoulder-ruffle-right-overlay",
+          "texture": "Parts/Physics/costume-base.png",
+          "joint": "root",
+          "zIndex": 116,
+          "clipX": 197,
+          "clipY": 205,
+          "clipWidth": 39,
+          "clipHeight": 61,
+          "visibilityRule": "unless-right-inward"
+        },
+        {
+          "name": "face",
+          "texture": "Parts/face.png",
+          "joint": "head",
+          "zIndex": 120
+        },
+        {
+          "name": "nose",
+          "texture": "Parts/nose.png",
+          "joint": "head",
+          "zIndex": 130
+        },
+        {
+          "name": "mouth",
+          "texture": "Parts/mouth.png",
+          "joint": "head",
+          "zIndex": 140,
+          "slot": "mouth"
+        },
+        {
+          "name": "eyebrow-l",
+          "texture": "Parts/eyebrow-l.png",
+          "joint": "head",
+          "zIndex": 150
+        },
+        {
+          "name": "eyewhite-r",
+          "texture": "Parts/eyewhite-r.png",
+          "joint": "head",
+          "zIndex": 160,
+          "slot": "eyes"
+        },
+        {
+          "name": "eyewhite-l",
+          "texture": "Parts/eyewhite-l.png",
+          "joint": "head",
+          "zIndex": 170,
+          "slot": "eyes"
+        },
+        {
+          "name": "irides-r",
+          "texture": "Parts/irides-r.png",
+          "joint": "head",
+          "zIndex": 180,
+          "slot": "eyes"
+        },
+        {
+          "name": "irides-l",
+          "texture": "Parts/irides-l.png",
+          "joint": "head",
+          "zIndex": 190,
+          "slot": "eyes"
+        },
+        {
+          "name": "eyebrow-r",
+          "texture": "Parts/eyebrow-r.png",
+          "joint": "head",
+          "zIndex": 200
+        },
+        {
+          "name": "eyelash-r",
+          "texture": "Parts/eyelash-r.png",
+          "joint": "head",
+          "zIndex": 210,
+          "slot": "eyes"
+        },
+        {
+          "name": "eyelash-l",
+          "texture": "Parts/eyelash-l.png",
+          "joint": "head",
+          "zIndex": 220,
+          "slot": "eyes"
+        },
+        {
+          "name": "front-hair",
+          "texture": "Parts/front-hair.png",
+          "joint": "hair-front",
+          "zIndex": 230,
+          "clipX": 0,
+          "clipY": 58,
+          "clipWidth": 338,
+          "clipHeight": 387
+        },
+        {
+          "name": "ahoge",
+          "texture": "Parts/front-hair.png",
+          "joint": "ahoge",
+          "zIndex": 231,
+          "clipX": 0,
+          "clipY": 0,
+          "clipWidth": 338,
+          "clipHeight": 58
+        },
+        {
+          "name": "eyes-blink",
+          "texture": "Parts/eyes-blink.png",
+          "joint": "head",
+          "zIndex": 400,
+          "slot": "eyes",
+          "expression": "blink"
+        },
+        {
+          "name": "mouth-typing",
+          "texture": "Parts/mouth-typing.png",
+          "joint": "head",
+          "zIndex": 401,
+          "slot": "mouth",
+          "expression": "typing"
+        },
+        {
+          "name": "mouth-surprised",
+          "texture": "Parts/mouth-surprised.png",
+          "joint": "head",
+          "zIndex": 401,
+          "slot": "mouth",
+          "expression": "surprised"
+        }
+      ]
+    },
+    "side": {
+      "parts": [
+        {
+          "name": "side",
+          "texture": "Source/side-registered.png",
+          "joint": "root",
+          "zIndex": 0
+        }
+      ]
+    },
+    "side-walk": {
+      "parts": [
+        {
+          "name": "side-leg-far",
+          "texture": "Parts/WalkLegs/side-leg-far.png",
+          "joint": "side-leg-far",
+          "zIndex": 0,
+          "opacity": 0.86
+        },
+        {
+          "name": "side-leg-near",
+          "texture": "Parts/WalkLegs/side-leg-near.png",
+          "joint": "side-leg-near",
+          "zIndex": 10
+        },
+        {
+          "name": "side-seam-underlay",
+          "texture": "Parts/Physics/side-seam-underlay.png",
+          "joint": "root",
+          "zIndex": 11
+        },
+        {
+          "name": "side-tail-root",
+          "texture": "Parts/Physics/side-tail-root.png",
+          "joint": "root",
+          "zIndex": 12
+        },
+        {
+          "name": "side-tail-tip",
+          "texture": "Parts/Physics/side-tail-tip.png",
+          "joint": "tail-side",
+          "zIndex": 13
+        },
+        {
+          "name": "side-skirt-anchor",
+          "texture": "Parts/Physics/side-skirt-anchor.png",
+          "joint": "root",
+          "zIndex": 15
+        },
+        {
+          "name": "side-skirt-flap",
+          "texture": "Parts/Physics/side-skirt-flap.png",
+          "joint": "skirt-side",
+          "zIndex": 16
+        },
+        {
+          "name": "side-ear",
+          "texture": "Parts/Physics/side-ear.png",
+          "joint": "ear-side",
+          "zIndex": 18
+        },
+        {
+          "name": "side-junction-cover",
+          "texture": "Parts/Physics/side-junction-cover.png",
+          "joint": "root",
+          "zIndex": 19
+        },
+        {
+          "name": "side-character-base",
+          "texture": "Parts/Physics/side-character-base-eared.png",
+          "joint": "root",
+          "zIndex": 20
+        },
+        {
+          "name": "side-hair-soft",
+          "texture": "Parts/Physics/side-hair-soft.png",
+          "joint": "hair-side",
+          "zIndex": 21
+        }
+      ]
+    },
+    "side-held": {
+      "parts": [
+        {
+          "name": "side-held-leg-far",
+          "texture": "Parts/SideHeld/leg-far.png",
+          "joint": "held-leg-far",
+          "zIndex": 0
+        },
+        {
+          "name": "side-held-leg-near",
+          "texture": "Parts/SideHeld/leg-near.png",
+          "joint": "held-leg-near",
+          "zIndex": 10
+        },
+        {
+          "name": "side-held-base",
+          "texture": "Parts/SideHeld/base-soft.png",
+          "joint": "root",
+          "zIndex": 20
+        },
+        {
+          "name": "side-held-hair",
+          "texture": "Parts/SideHeld/hair-soft.png",
+          "joint": "hair-side",
+          "zIndex": 21
+        }
+      ]
+    },
+    "back": {
+      "parts": [
+        {
+          "name": "back",
+          "texture": "Source/back-registered.png",
+          "joint": "root",
+          "zIndex": 0
+        }
+      ]
+    },
+    "back-walk": {
+      "parts": [
+        {
+          "name": "back-leg-left",
+          "texture": "Parts/WalkLegs/front-leg-left.png",
+          "joint": "foot-left",
+          "zIndex": 0
+        },
+        {
+          "name": "back-leg-right",
+          "texture": "Parts/WalkLegs/front-leg-right.png",
+          "joint": "foot-right",
+          "zIndex": 10
+        },
+        {
+          "name": "back-seam-underlay",
+          "texture": "Parts/Physics/back-seam-underlay.png",
+          "joint": "root",
+          "zIndex": 11
+        },
+        {
+          "name": "back-skirt-anchor",
+          "texture": "Parts/Physics/back-skirt-anchor.png",
+          "joint": "root",
+          "zIndex": 15
+        },
+        {
+          "name": "back-skirt-flap",
+          "texture": "Parts/Physics/back-skirt-flap.png",
+          "joint": "skirt-back",
+          "zIndex": 16
+        },
+        {
+          "name": "back-ear-left",
+          "texture": "Parts/Physics/back-ear-left.png",
+          "joint": "ear-back-left",
+          "zIndex": 17
+        },
+        {
+          "name": "back-ear-right",
+          "texture": "Parts/Physics/back-ear-right.png",
+          "joint": "ear-back-right",
+          "zIndex": 17
+        },
+        {
+          "name": "back-tail-root",
+          "texture": "Parts/Physics/back-tail-root.png",
+          "joint": "root",
+          "zIndex": 18
+        },
+        {
+          "name": "back-tail-tip",
+          "texture": "Parts/Physics/back-tail-tip.png",
+          "joint": "tail-back",
+          "zIndex": 19
+        },
+        {
+          "name": "back-character-base",
+          "texture": "Parts/Physics/back-character-base-eared.png",
+          "joint": "root",
+          "zIndex": 20
+        }
+      ]
+    }
+  }
+}

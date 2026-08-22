@@ -1,0 +1,10 @@
+.vs/
+**/bin/
+**/obj/
+**/*.user
+**/__pycache__/
+*.py[cod]
+qa-build/
+qa-*.png
+*.tmp
+*.log
